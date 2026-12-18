@@ -1,0 +1,17 @@
+target/
+out/
+*.log
+.env
+.env.*
+*.local.properties
+
+# Keep only the shared IntelliJ project files.
+*/.idea/
+/.idea/*
+!/.idea/.gitignore
+!/.idea/misc.xml
+!/.idea/modules.xml
+!/.idea/TP31_Spring_Boot_RabbitMQ.iml
+
+# Local tooling.
+/skills/

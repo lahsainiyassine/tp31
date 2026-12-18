@@ -1,0 +1,9 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="TP31 Task 2 Producer" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+    <module name="microservices-messaging-producer" />
+    <option name="SPRING_BOOT_MAIN_CLASS" value="oussama.microservices.messaging.MessagingApplication" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>

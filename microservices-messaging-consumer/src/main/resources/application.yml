@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: microservices-messaging-consumer
+  rabbitmq:
+    host: localhost
+    port: 5672
+    username: guest
+    password: guest
+    exchange: user.exchange
+    queue: user.queue
+    routingkey: user.routingkey
+  datasource:
+    url: jdbc:mariadb://127.0.0.1:${MARIADB_PORT:3306}/testdb
+    username: ${MARIADB_USER:kosysh}
+    password: ${MARIADB_PASSWORD}
+  jpa:
+    hibernate:
+      ddl-auto: update

@@ -1,0 +1,9 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="TP31 Task 2 Consumer" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+    <module name="microservices-messaging-consumer" />
+    <option name="SPRING_BOOT_MAIN_CLASS" value="oussama.microservices.messagingconsumer.MessagingConsumerApplication" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>

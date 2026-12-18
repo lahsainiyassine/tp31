@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: microservices-messaging-producer
+  rabbitmq:
+    host: localhost
+    port: 5672
+    username: guest
+    password: guest
+    exchange: user.exchange
+    queue: user.queue
+    routingkey: user.routingkey
+
+server:
+  port: 8081
