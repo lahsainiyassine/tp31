@@ -1,36 +1,8 @@
 # TP 31 — Microservices Spring Boot avec RabbitMQ
 
-[Énoncé du professeur sur MLIAEdu](https://mliaedu.toubkalit.com/student/courses/7/labs/293)
 
-Le TP met en place deux échanges de messages JSON entre services Spring Boot. La tâche 1 vérifie la réception dans la console. La tâche 2 ajoute l’enregistrement dans la table `testdb.user`.
 
-## Prise en main
 
-Clonez le dépôt ou téléchargez-le depuis **Code → Download ZIP** sur GitHub. Ouvrez le dossier du projet dans IntelliJ IDEA avec un JDK 21 ou supérieur.
-
-RabbitMQ doit être accessible sur le port AMQP `5672`. Si vous utilisez Podman et que le conteneur du TP existe déjà, démarrez-le avec `podman start tp31-rabbitmq`. Sinon, créez-le avec la commande suivante.
-
-```bash
-podman run -d --name tp31-rabbitmq -p 127.0.0.1:5672:5672 -p 127.0.0.1:15672:15672 docker.io/library/rabbitmq:3.12.9-management
-```
-
-## Tâche 1 — Producer et Consumer avec messagerie JSON
-
-### 1.1 Créer le Producer
-
-![Démarrage du Producer de la tâche 1 dans IntelliJ IDEA](Screenshot_20261216_095718.png)
-
-Le projet `spring-rabbitmq-producer` expose `POST /publish` sur le port `8123`. Il ajoute un identifiant et une date au message, puis le publie en JSON.
-
-### 1.2 Créer le Consumer
-
-![Démarrage et connexion RabbitMQ du Consumer de la tâche 1 dans IntelliJ IDEA](Screenshot_20261216_095731.png)
-
-Le projet `spring-rabbitmq-consumer` écoute la file `2ite_micro_message_queue` avec `@RabbitListener` et affiche le message reçu.
-
-### 1.3 Lancer et tester la communication
-
-Lancez `SpringRabbitmqProducerApplication` et `SpringRabbitmqConsumerApplication` avec **Run** dans IntelliJ. Dans Postman, envoyez un objet JSON contenant le champ `message` à `http://localhost:8123/publish`.
 
 ![Requête POST /publish et réponse dans Postman](Screenshot_20261216_101645.png)
 
